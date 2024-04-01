@@ -76,31 +76,44 @@ docker compose up –build
 ## 建立翻譯設定檔
 
 ### 來源
-<b style="font-weight:normal;" id="docs-internal-guid-0f534b48-7fff-cf2b-d2cd-b2abafc6af51"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
+<b style="font-weight:normal;" id="docs-internal-guid-058894a1-7fff-d7c5-e476-a316ad9abf42"><div dir="ltr" style="margin-left:0pt;" align="left">
 來源 | https://github.com/nextcloud/android
 -- | --
 分支(branch) | master
 提交(commit) | 54155a725de6a2ea9b986dc05a4829ffb8be8a86
-提交日期 | 2023/12/12
-同步日期 | 2023/12/12
 版本 | 3.27.0
-版本日期 | 2023/12/12
-
+日期 | 2023/12/12
 </div></b>
 
 ### Weblate 元件
-<b style="font-weight:normal;" id="docs-internal-guid-983dd7ac-7fff-0534-1b1c-394f35787aa1"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | android
+<b style="font-weight:normal;" id="docs-internal-guid-98ffdd02-7fff-1d08-1940-4dc282940f6e"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | android
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/nextcloud.android.git
-儲存庫分支 | i18n
-翻譯檔案格式 | Android 字串資源
-翻譯檔案遮罩 | app/src/main/res/values-*/strings.xml
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/nextcloud.android.git
-推送分支 | i18n
-單語的基底語言檔 | app/src/main/res/values/strings.xml
-新翻譯的模板 |  
+檔案格式 | Android 字串資源
+檔案遮罩 | app/src/main/res/values-*/strings.xml
+單語言的基底語言檔 | app/src/main/res/values/strings.xml
 語言篩選 | ^(zh-rTW)$
-
 </div></b>
+
+### 建立Demo測試
+
+安裝Android Studio 2023.1.1
+```
+https://developer.android.com/studio?hl=zh-tw
+```
+
+下載Nextcloud Android
+```
+git clone https://github.com/nextcloud/android.git
+```
+
+開啟 Nextcloud Android  專案
+```
+開啟 nextcloud.android 專案目錄
+```
+
+設定模擬器目標並執行
+```
+Run/Debug 選單設定 app > 目標模擬器
+執行專案後會將APP安裝於模擬器並開始執行
+```
