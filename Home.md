@@ -1,1 +1,1 @@
-Welcome to the nextcloud.android wiki!
+* [Setup](https://github.com/Hunger-King/nextcloud.android/wiki/Setup)
